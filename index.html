@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pon a prueba tus conocimientos sobre Google Cloud Platform.">
+    <title>Cloud Quiz | Cloud Explorer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-content">
+            <a href="https://cloudexplorer.blog" class="brand">
+                <span class="cloud-icon">☁</span>
+                <div>
+                    <strong>Cloud Quiz</strong>
+                    <small>Cloud Explorer</small>
+                </div>
+            </a>
+
+            <a href="https://cloudexplorer.blog" class="back-link">
+                ← Volver al sitio
+            </a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="tag">APRENDIZAJE INTERACTIVO</span>
+            <h1>¿Cuánto sabes sobre <span>Google Cloud?</span></h1>
+            <p>
+                Pon a prueba tus conocimientos sobre la computación
+                en la nube y los principales servicios de GCP.
+            </p>
+        </section>
+
+        <section id="start-screen" class="card">
+            <div class="large-icon">☁</div>
+            <h2>¡Bienvenido a Cloud Quiz!</h2>
+            <p>
+                Responde 10 preguntas, descubre tu puntuación
+                y aprende con la explicación de cada respuesta.
+            </p>
+
+            <div class="features">
+                <div>
+                    <strong>10</strong>
+                    <span>Preguntas</span>
+                </div>
+                <div>
+                    <strong>100</strong>
+                    <span>Puntos máximos</span>
+                </div>
+                <div>
+                    <strong>Libre</strong>
+                    <span>Sin límite de tiempo</span>
+                </div>
+            </div>
+
+            <button id="start-btn" class="primary-btn">
+                Comenzar cuestionario →
+            </button>
+        </section>
+
+        <section id="quiz-screen" class="card hidden">
+
+            <div class="quiz-info">
+                <span id="question-counter">Pregunta 1 de 10</span>
+                <span id="score">Puntuación: 0</span>
+            </div>
+
+            <div class="progress-track"
+                 role="progressbar"
+                 aria-label="Progreso del cuestionario"
+                 aria-valuemin="0"
+                 aria-valuemax="100"
+                 aria-valuenow="0">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question"></h2>
+
+            <div id="answers" class="answers"></div>
+
+            <div id="feedback" class="feedback hidden"
+                 role="status" aria-live="polite"></div>
+
+            <button id="next-btn" class="primary-btn" disabled>
+                Siguiente pregunta →
+            </button>
+
+        </section>
+
+        <section id="result-screen" class="card hidden">
+
+            <div class="large-icon">🏆</div>
+
+            <h2>¡Cuestionario completado!</h2>
+
+            <div class="result-circle">
+                <span id="percentage">0%</span>
+            </div>
+
+            <h3 id="result-title"></h3>
+
+            <p id="result-message"></p>
+
+            <div class="features">
+                <div>
+                    <strong id="correct-count">0</strong>
+                    <span>Correctas</span>
+                </div>
+                <div>
+                    <strong id="incorrect-count">0</strong>
+                    <span>Incorrectas</span>
+                </div>
+                <div>
+                    <strong id="final-score">0</strong>
+                    <span>Puntos</span>
+                </div>
+            </div>
+
+            <button id="restart-btn" class="primary-btn">
+                Volver a jugar
+            </button>
+
+            <a href="https://cloudexplorer.blog" class="secondary-btn">
+                Regresar a Cloud Explorer
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Cloud Quiz — Cloud Explorer © 2026</p>
+        <p>Universidad Don Bosco | ASN901 — Proyecto Fase 2</p>
+        <p>Aplicación web educativa sobre Google Cloud Platform.</p>
+    </footer>
+
+</body>
+</html>
